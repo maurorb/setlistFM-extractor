@@ -1,0 +1,15 @@
+numpy==2.2.5
+pandas==2.2.3
+tqdm==4.67.1
+beautifulsoup4==4.14.2
+requests==2.32.5
+ipykernel==6.29.5
+ipython==9.2.0
+ipython_pygments_lexers==1.1.1
+jupyter_client==8.6.3
+jupyter_core==5.7.2
+python-dateutil==2.9.0.post0
+python-rtmidi==1.5.8
+pytz==2025.2
+pywin32==310
+pyzmq==26.4.0
